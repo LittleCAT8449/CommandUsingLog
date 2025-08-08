@@ -1,0 +1,5 @@
+name: CommandListener
+version: '1.0-SNAPSHOT'
+main: org.soulgatti.commandListener.CommandListener
+api-version: '1.21'
+authors: [ SoulGatti ]
